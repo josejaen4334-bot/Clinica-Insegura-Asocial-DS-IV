@@ -1,0 +1,6 @@
+@CajaInseguraAsocial_HostAddress = http://localhost:5269
+
+GET {{CajaInseguraAsocial_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
