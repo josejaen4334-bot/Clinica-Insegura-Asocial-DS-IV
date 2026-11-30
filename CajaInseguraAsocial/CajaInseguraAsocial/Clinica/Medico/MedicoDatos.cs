@@ -1,6 +1,8 @@
 ﻿using MySqlConnector;
+using CajaInseguraAsocial.ConexionBd;
+using CajaInseguraAsocial.Clinica.Medico;
 
-namespace CajaInseguraAsocial
+namespace Clinica.Medico
 {
     public class MedicoDatos
     {

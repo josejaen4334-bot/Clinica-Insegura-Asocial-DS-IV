@@ -1,6 +1,6 @@
 ﻿using MySqlConnector;
 
-namespace CajaInseguraAsocial
+namespace CajaInseguraAsocial.ConexionBd
 {
     public class ConexionBd
     {

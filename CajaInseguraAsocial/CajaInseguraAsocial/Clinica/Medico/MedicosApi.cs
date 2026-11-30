@@ -1,4 +1,4 @@
-﻿namespace CajaInseguraAsocial
+﻿namespace CajaInseguraAsocial.Clinica.Medico
 {
     public class MedicosApi{
         public int IdMedico { get; set; }
